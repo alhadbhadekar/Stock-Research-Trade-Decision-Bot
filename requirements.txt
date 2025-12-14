@@ -1,0 +1,6 @@
+openai-agents
+pydantic>=2.0
+python-dotenv
+httpx
+requests
+python-dotenv
